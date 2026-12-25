@@ -45,7 +45,13 @@ Logika murni (VFS, kalkulator, Minesweeper, Solitaire, Command Prompt, flood fil
 
 ## Deploy
 
-`base: './'` sudah diatur, jadi hasil `dist/` dapat dipublikasikan ke GitHub Pages atau Vercel tanpa konfigurasi tambahan.
+`base: './'` sudah diatur, jadi isi `dist/` dapat disajikan dari sub-path. Yang harus dipublikasikan adalah `dist/`, bukan sumber branch. Belum ada workflow deploy otomatis.
+
+## Dokumentasi
+
+- [Checkpoint](docs/CHECKPOINT.md): status dan cara melanjutkan
+- [PRD](docs/PRD.md), [SPEC](docs/SPEC.md), [Arsitektur](docs/ARCHITECTURE.md), [Desain](docs/DESIGN.md)
+- [Konteks](docs/CONTEXT.md), [Alur kerja](docs/WORKFLOW.md)
 
 ## Catatan
 

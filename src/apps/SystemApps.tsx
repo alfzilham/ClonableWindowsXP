@@ -12,7 +12,7 @@ export function About({ windowId }: AppProps) {
     <div className="about">
       <div className="about-banner"><Icon name="windows" size={48} /><div><b>Windows</b><sup>xp</sup><small>Clone Edition</small></div></div>
       <div className="about-body">
-        <p><b>Windows XP Clone</b><br />Version 2.0 (React + TypeScript)</p>
+        <p><b>Windows XP Clone</b><br />Version 0.1.0 (React + TypeScript)</p>
         <p>A fan-made recreation of the classic desktop, built for nostalgia. It runs entirely in your browser; files are stored locally in IndexedDB.</p>
         <p>This project is not affiliated with or endorsed by Microsoft.</p>
         <p>Registered to: <b>{os.get().userName}</b></p>
